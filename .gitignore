@@ -1,0 +1,12 @@
+## .NET
+bin/
+obj/
+
+## Rider / IDE
+.idea/
+*.user
+
+## SQLite database files (generated at runtime, not source)
+*.db
+*.db-shm
+*.db-wal
